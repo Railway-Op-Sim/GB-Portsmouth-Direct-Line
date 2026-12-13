@@ -1,0 +1,24 @@
+schema_version = "2"
+minimum_required = "2.4.0"
+doc_files = [ "Portsmouth_Direct_Line.md",]
+release_date = "2026-12-13"
+version = "1.0.0"
+country_code = "GB"
+factual = true
+description = ""
+year = 2026
+display_name = "Portsmouth Direct Line"
+name = "Portsmouth Direct Line"
+signal_position = "left"
+author = "Oxalin1"
+contributors = []
+[[scenario]]
+rly_file = "Portsmouth_Direct_Line_2025.rly"
+name = "Portsmouth Direct Line 2025"
+ttb_files = [ "Portsmouth_Direct_Line_2025-11-17.ttb", "Portsmouth_Direct_Line_2025-11-15.ttb",]
+
+[[scenario]]
+rly_file = "Portsmouth_Direct_Line_2021.rly"
+name = "Portsmouth Direct Line 2021"
+ttb_files = [ "Portsmouth_Direct_Line_2021-05-12.ttb",]
+
