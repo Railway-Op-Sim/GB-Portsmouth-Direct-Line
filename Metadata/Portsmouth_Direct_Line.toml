@@ -3,7 +3,7 @@ minimum_required = "2.4.0"
 doc_files = [ "Portsmouth_Direct_Line.md",]
 img_files = [ "Portsmouth_Direct_Line_2021.bmp",]
 release_date = "2025-11-04"
-version = "1.0.0"
+version = "2.0.0"
 country_code = "GB"
 factual = true
 description = "Portsmouth Direct Line from Farncombe to Rowlands Castl"
@@ -12,6 +12,7 @@ name = "Portsmouth Direct Line"
 signal_position = "left"
 author = "Oxalin"
 contributors = []
+
 [[scenario]]
 year = 2025
 rly_file = "Portsmouth_Direct_Line_2025.rly"
